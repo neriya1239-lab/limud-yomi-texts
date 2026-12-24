@@ -1,0 +1,400 @@
+{
+ "built": "2026-12-24T13:48:25.738Z",
+ "problems": [
+  "mishnah: 1 of 525 units without text",
+  "chovotHaLevavot: 2 of 93 units without text",
+  "morehNevuchim: 1 of 184 units without text",
+  "benIshChai: 54 of 2155 units without text",
+  "tur: 1 of 1704 units without text",
+  "rambanOnTorah: 1 of 187 units without text"
+ ],
+ "books": [
+  {
+   "book": "tanakh",
+   "license": "PD",
+   "units": 929,
+   "missing": 0,
+   "parts": 20,
+   "bytes": 5032261,
+   "gzip": 1035665
+  },
+  {
+   "book": "mishnah",
+   "license": "CC-BY-NC",
+   "units": 524,
+   "missing": 1,
+   "parts": 13,
+   "bytes": 3173184,
+   "gzip": 570999
+  },
+  {
+   "book": "talmudBavli",
+   "license": "CC-BY-SA",
+   "units": 2684,
+   "missing": 0,
+   "parts": 69,
+   "bytes": 17502666,
+   "gzip": 3972150
+  },
+  {
+   "book": "shulchanArukhOC",
+   "license": "CC-BY-NC",
+   "units": 1704,
+   "missing": 0,
+   "parts": 54,
+   "bytes": 14134449,
+   "gzip": 2415321
+  },
+  {
+   "book": "mishnehTorah",
+   "license": "CC-BY-NC",
+   "units": 1023,
+   "missing": 0,
+   "parts": 48,
+   "bytes": 12281049,
+   "gzip": 2255406
+  },
+  {
+   "book": "kitzurShulchanArukh",
+   "license": "CC-BY-NC",
+   "units": 221,
+   "missing": 0,
+   "parts": 11,
+   "bytes": 2610214,
+   "gzip": 541588
+  },
+  {
+   "book": "mishnahBerurah",
+   "license": "PD",
+   "units": 697,
+   "missing": 0,
+   "parts": 26,
+   "bytes": 6631832,
+   "gzip": 1679575
+  },
+  {
+   "book": "mesillatYesharim",
+   "license": "PD",
+   "units": 26,
+   "missing": 0,
+   "parts": 2,
+   "bytes": 486386,
+   "gzip": 110676
+  },
+  {
+   "book": "chafetzChaim",
+   "license": "CC-BY-SA",
+   "units": 216,
+   "missing": 0,
+   "parts": 3,
+   "bytes": 675671,
+   "gzip": 144961
+  },
+  {
+   "book": "shemiratHaLashon",
+   "license": "unknown",
+   "units": 86,
+   "missing": 0,
+   "parts": 6,
+   "bytes": 1363816,
+   "gzip": 301872
+  },
+  {
+   "book": "orchotTzadikim",
+   "license": "CC-BY-SA",
+   "units": 28,
+   "missing": 0,
+   "parts": 4,
+   "bytes": 952393,
+   "gzip": 214500
+  },
+  {
+   "book": "shaareiTeshuvah",
+   "license": "PD",
+   "units": 4,
+   "missing": 0,
+   "parts": 2,
+   "bytes": 602873,
+   "gzip": 133201
+  },
+  {
+   "book": "chovotHaLevavot",
+   "license": "CC0",
+   "units": 91,
+   "missing": 2,
+   "parts": 6,
+   "bytes": 1434890,
+   "gzip": 308909
+  },
+  {
+   "book": "peleYoetz",
+   "license": "CC-BY-NC",
+   "units": 391,
+   "missing": 0,
+   "parts": 9,
+   "bytes": 2152377,
+   "gzip": 591131
+  },
+  {
+   "book": "seferHaChinukh",
+   "license": "CC0",
+   "units": 613,
+   "missing": 0,
+   "parts": 16,
+   "bytes": 3894487,
+   "gzip": 792704
+  },
+  {
+   "book": "kuzari",
+   "license": "CC-BY-SA",
+   "units": 5,
+   "missing": 0,
+   "parts": 3,
+   "bytes": 797221,
+   "gzip": 180115
+  },
+  {
+   "book": "derekhHashem",
+   "license": "PD",
+   "units": 28,
+   "missing": 0,
+   "parts": 2,
+   "bytes": 288674,
+   "gzip": 72871
+  },
+  {
+   "book": "nefeshHaChayim",
+   "license": "PD",
+   "units": 98,
+   "missing": 0,
+   "parts": 3,
+   "bytes": 625066,
+   "gzip": 166917
+  },
+  {
+   "book": "morehNevuchim",
+   "license": "PD",
+   "units": 183,
+   "missing": 1,
+   "parts": 6,
+   "bytes": 1403714,
+   "gzip": 357033
+  },
+  {
+   "book": "emunotVeDeot",
+   "license": "PD",
+   "units": 110,
+   "missing": 0,
+   "parts": 3,
+   "bytes": 685968,
+   "gzip": 182841
+  },
+  {
+   "book": "seferHaIkkarim",
+   "license": "CC-BY",
+   "units": 153,
+   "missing": 0,
+   "parts": 7,
+   "bytes": 1669058,
+   "gzip": 398062
+  },
+  {
+   "book": "netivotOlam",
+   "license": "PD",
+   "units": 136,
+   "missing": 0,
+   "parts": 12,
+   "bytes": 3024362,
+   "gzip": 671194
+  },
+  {
+   "book": "gevurotHashem",
+   "license": "PD",
+   "units": 72,
+   "missing": 0,
+   "parts": 10,
+   "bytes": 2752172,
+   "gzip": 506783
+  },
+  {
+   "book": "tiferetYisrael",
+   "license": "PD",
+   "units": 70,
+   "missing": 0,
+   "parts": 5,
+   "bytes": 1125982,
+   "gzip": 257555
+  },
+  {
+   "book": "tanya",
+   "license": "CC-BY-NC",
+   "units": 124,
+   "missing": 0,
+   "parts": 6,
+   "bytes": 1386511,
+   "gzip": 274406
+  },
+  {
+   "book": "likuteiMoharan",
+   "license": "PD",
+   "units": 286,
+   "missing": 0,
+   "parts": 13,
+   "bytes": 3300109,
+   "gzip": 645414
+  },
+  {
+   "book": "kedushatLevi",
+   "license": "PD",
+   "units": 85,
+   "missing": 0,
+   "parts": 9,
+   "bytes": 2476586,
+   "gzip": 583886
+  },
+  {
+   "book": "noamElimelech",
+   "license": "PD",
+   "units": 524,
+   "missing": 0,
+   "parts": 8,
+   "bytes": 1853387,
+   "gzip": 440828
+  },
+  {
+   "book": "sefatEmet",
+   "license": "PD",
+   "units": 1785,
+   "missing": 0,
+   "parts": 31,
+   "bytes": 7800427,
+   "gzip": 1886852
+  },
+  {
+   "book": "meiHaShiloach",
+   "license": "CC0",
+   "units": 566,
+   "missing": 0,
+   "parts": 13,
+   "bytes": 3192824,
+   "gzip": 697310
+  },
+  {
+   "book": "rashiOnTorah",
+   "license": "PD",
+   "units": 187,
+   "missing": 0,
+   "parts": 10,
+   "bytes": 2550095,
+   "gzip": 633842
+  },
+  {
+   "book": "peniniHalakha",
+   "license": "CC-BY-NC",
+   "units": 317,
+   "missing": 0,
+   "parts": 62,
+   "bytes": 18950172,
+   "gzip": 5818191
+  },
+  {
+   "book": "midrashRabbah",
+   "license": "CC-BY-NC",
+   "units": 266,
+   "missing": 0,
+   "parts": 39,
+   "bytes": 10911652,
+   "gzip": 2210705
+  },
+  {
+   "book": "midrashTanchuma",
+   "license": "PD",
+   "units": 767,
+   "missing": 0,
+   "parts": 17,
+   "bytes": 4328642,
+   "gzip": 881969
+  },
+  {
+   "book": "chayeiAdam",
+   "license": "PD",
+   "units": 69,
+   "missing": 0,
+   "parts": 3,
+   "bytes": 771709,
+   "gzip": 196772
+  },
+  {
+   "book": "benIshChai",
+   "license": "PD",
+   "units": 2101,
+   "missing": 54,
+   "parts": 12,
+   "bytes": 3131194,
+   "gzip": 678464
+  },
+  {
+   "book": "arukhHaShulchan",
+   "license": "CC-BY-SA",
+   "units": 1554,
+   "missing": 0,
+   "parts": 118,
+   "bytes": 33015113,
+   "gzip": 8004822
+  },
+  {
+   "book": "tur",
+   "license": "PD",
+   "units": 1703,
+   "missing": 1,
+   "parts": 39,
+   "bytes": 9974513,
+   "gzip": 1874867
+  },
+  {
+   "book": "rambanOnTorah",
+   "license": "CC0",
+   "units": 186,
+   "missing": 1,
+   "parts": 21,
+   "bytes": 5608756,
+   "gzip": 1255452
+  },
+  {
+   "book": "einYaakov",
+   "license": "PD",
+   "units": 350,
+   "missing": 0,
+   "parts": 22,
+   "bytes": 6003929,
+   "gzip": 1382308
+  },
+  {
+   "book": "pirkeiDeRabbiEliezer",
+   "license": "PD",
+   "units": 54,
+   "missing": 0,
+   "parts": 3,
+   "bytes": 708309,
+   "gzip": 147768
+  },
+  {
+   "book": "tosefta",
+   "license": "PD",
+   "units": 421,
+   "missing": 0,
+   "parts": 11,
+   "bytes": 2806080,
+   "gzip": 632740
+  },
+  {
+   "book": "seferHaMitzvot",
+   "license": "PD",
+   "units": 631,
+   "missing": 0,
+   "parts": 4,
+   "bytes": 827086,
+   "gzip": 156708
+  }
+ ]
+}
